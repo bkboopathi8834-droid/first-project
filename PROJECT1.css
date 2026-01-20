@@ -1,0 +1,88 @@
+        *{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgb(38, 226, 198) 0%, rgb(24, 6, 142) 28%, rgb(86, 210, 61) 100%);
+    background-attachment: fixed;
+    font-family: sans-serif;
+}
+#container{
+   width: 500px;
+   margin: 4vh auto;
+   background-color: whitesmoke;
+   padding: 55px;
+   border-radius: 5px;
+}
+#container h1{
+    color: blue;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -20px;
+}
+.submit input{
+    padding: 10px 50px;
+    background-color: rgb(43, 46, 226);
+    border-radius: 5px;
+    color: whitesmoke;
+    display: flex;
+    font-size: 15px;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+}
+.submit{
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    position: relative;
+    top: 15px;
+}
+.submit input:hover{
+    box-shadow: 1px 1px 10px rgb(40, 10, 40);
+    color: black;
+}
+.name,.email,.password,.confirm{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+input{
+    border-radius: 5px;
+    margin-top: 5px;
+    font-size: 15px;
+    padding: 8px;
+    border: 1px solid rgb(114, 209, 209);
+}
+.error{
+    color: red;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+/* Change border of input only when error */
+.error input {
+    border: 2px solid red;
+}
+
+/* Change border of input only when success */
+.success input {
+    border: 2px solid green;
+}
+
+/* Keep label color always black */
+.name label,
+.email label,
+.password label,
+.confirm label {
+    color: black;
+}
+
+/* Smooth transition for border */
+input {
+    transition: 0.3s all;
+}
